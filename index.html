@@ -23,14 +23,14 @@
       <div>
         <p class="eyebrow">COMPUTER ENGINEERING · DEVELOPER PORTFOLIO</p>
         <h1>문제를 발견하고,<br><span>직접 구현하며 배우는</span><br>개발자 지현윤입니다.</h1>
-        <p class="lead">웹 개발, AI 객체 탐지, IoT 데이터 처리, 로봇 자동화, 모바일 앱 프로젝트를 통해 아이디어를 실제 기능으로 구현해 왔습니다.</p>
+        <p class="lead">웹 개발, AI Agent, AI 객체 탐지, IoT 데이터 처리, 로봇 자동화, 모바일 앱 프로젝트를 통해 아이디어를 실제 기능으로 구현해 왔습니다.</p>
         <div class="actions">
           <a class="btn primary" href="#projects">프로젝트 보기</a>
           <a class="btn" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub</a>
         </div>
       </div>
       <aside class="summary">
-        <div><strong>5</strong><span>Projects</span></div>
+        <div><strong>6</strong><span>Projects · 1 Award</span></div>
         <div><strong>Web · AI · IoT</strong><span>Areas</span></div>
         <div><strong>Team + Personal</strong><span>Experience</span></div>
       </aside>
@@ -80,43 +80,79 @@
           <a class="link" href="https://github.com/Food-G/FoodGuard/tree/jhy" target="_blank" rel="noreferrer">jhy 브랜치 보기 →</a>
         </article>
 
+        <article class="project featured">
+          <div class="meta"><span>02</span><span>🏅 입선 · AI Agent · 3인 팀</span></div>
+          <h3>경남 이주자 맞춤형 생활권 탐색 AI</h3>
+          <p class="subtitle">제4회 경남 AI·SW 경진대회 대학부 입선 · 공공데이터로 경남 22개 지역을 비교하고 실제 위치 주변 시설까지 확인하는 AI Agent</p>
+          <div class="tags"><span>Python</span><span>Streamlit</span><span>Folium</span><span>Ollama</span><span>MCP</span><span>공공데이터 API</span></div>
+          <div class="visual-grid">
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/gyeongnam-ai/region-compare.jpg" alt="경남 시 지역 비교 결과 지도" loading="lazy"><figcaption>시 지역 7곳 비교 · 최적·균형·대안 후보 지도</figcaption></figure>
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/gyeongnam-ai/location-search.jpg" alt="위치 기반 주변시설 탐색" loading="lazy"><figcaption>반경 내 버스정류장·편의점 탐색</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/gyeongnam-ai/agent-architecture.png" alt="Agent 구조" loading="lazy"><figcaption>Agent 구조: AI는 해석·계획, 계산은 Python</figcaption></figure>
+          </div>
+          <div class="cols">
+            <div><h4>프로젝트</h4><p>구·시·군을 같은 행정유형끼리 나누고, 교통·의료·생활편의 시설을 인구 1만 명당으로 환산·정규화해 사용자가 승인한 가중치로 비교합니다. 8일 동안 개발했고, 팀 저장소 커밋 100건 중 85건을 작성했습니다.</p></div>
+            <div><h4>구현 내용</h4><ul><li>AI 요청 해석 → 사용자 승인 → Planner → Python 검증으로 이어지는 Agent 흐름</li><li>최적·균형·대안 후보 선정과 Critic 검증(근소차, 한 축 의존, 설명 사실 대조)</li><li>자연어 피드백을 축·방향으로만 추출해 Python 규칙으로 재평가</li><li>MCP 기반 위치 탐색 Agent와 답변 수치 대조(최대 3회 재작성)</li><li>자동화 테스트 539건 통과</li></ul></div>
+          </div>
+          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/gyeongnam-ai" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/gyeongnam-ai/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a><a class="link" href="docs/gyeongnam-ai/tech-spec.pdf" target="_blank" rel="noreferrer">기술설명서 PDF →</a><a class="link" href="https://github.com/asdqw1234561-cmyk/Gyeongnam-AI-SW-Competition-team_goyogoyo" target="_blank" rel="noreferrer">소스 코드 →</a></div>
+        </article>
+
         <article class="project">
-          <div class="meta"><span>02</span><span>AI · Team</span></div>
+          <div class="meta"><span>03</span><span>AI · 2인 팀</span></div>
           <h3>YOLOv8 기반 실시간 재활용 폐기물 분류 시스템</h3>
-          <p class="subtitle">웹캠 영상을 분석해 재활용품을 탐지·분류하고 결과를 기록하는 시스템</p>
+          <p class="subtitle">웹캠 영상을 분석해 재활용품을 탐지·분류하고 결과를 기록하는 「분리수거 판독기」</p>
           <div class="tags"><span>Python</span><span>YOLOv8n</span><span>OpenCV</span><span>Flask</span><span>Roboflow</span></div>
-          <figure class="visual-card visual-wide"><img class="project-shot" src="assets/recycling-visual.svg" alt="YOLOv8 재활용품 판독 시스템 시각화" loading="lazy"><figcaption>실시간 탐지 → 분류 → CSV 저장 → 웹 시각화 흐름</figcaption></figure>
-          <ul class="grid-list"><li>약 9,000장의 이미지 데이터셋을 활용한 YOLOv8n 학습</li><li>OpenCV 기반 실시간 웹캠 프레임 처리</li><li>탐지 클래스·Bounding Box·신뢰도 표시</li><li>Flask를 이용한 AI 모델과 웹 화면 연동</li><li>탐지 결과 CSV 저장 및 누적 분류 결과 시각화</li></ul>
-          <p class="result"><strong>구현 결과</strong> 실시간 객체 탐지·분류, CSV 저장, 누적 데이터 시각화 기능 구현</p>
+          <div class="visual-grid">
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/recycling/detection.jpg" alt="실시간 재활용품 탐지 화면" loading="lazy"><figcaption>실시간 탐지 (glass 0.74 · metal 0.74)</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/recycling/training-curves.png" alt="YOLOv8n 학습 곡선" loading="lazy"><figcaption>학습 곡선 (loss · precision · recall · mAP)</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/recycling/result-chart.png" alt="누적 분류 결과 원형 그래프" loading="lazy"><figcaption>누적 분류 결과 175건 시각화</figcaption></figure>
+          </div>
+          <ul class="grid-list"><li>약 9,000장의 Roboflow 데이터셋으로 YOLOv8n 학습</li><li>OpenCV 기반 실시간 웹캠 프레임 처리</li><li>탐지 클래스·Bounding Box·신뢰도 표시</li><li>Flask로 AI 모델과 웹 화면 연동</li><li>탐지 결과 CSV 저장 및 누적 분류 결과 시각화</li></ul>
+          <p class="result"><strong>구현 결과</strong> 실시간 탐지·분류, CSV 저장, 누적 시각화 구현 (모니터링 화면 목표 대비 80%) · Jetson Nano 이식은 용량 문제로 다음 과제로 남김</p>
+          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/recycling" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/recycling/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a></div>
         </article>
 
         <article class="project">
-          <div class="meta"><span>03</span><span>IoT · Team</span></div>
+          <div class="meta"><span>04</span><span>IoT · 3인 팀 · 팀장</span></div>
           <h3>IoT 온도 모니터링 시스템</h3>
-          <p class="subtitle">센서 데이터를 수집·저장·시각화하고 과열 상태를 경고하는 시스템</p>
+          <p class="subtitle">멀티탭 과열을 미리 감지하기 위해 센서 데이터를 수집·저장·시각화하고 경고하는 시스템</p>
           <div class="tags"><span>ESP32</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span></div>
-          <figure class="visual-card visual-wide"><img class="project-shot" src="assets/iot-visual.svg" alt="IoT 온도 모니터링 시스템 시각화" loading="lazy"><figcaption>ESP32 → MQTT → Node-RED → InfluxDB → Grafana 데이터 흐름</figcaption></figure>
-          <ul class="grid-list"><li>BME280 센서를 이용한 온·습도 데이터 수집</li><li>MQTT 기반 센서 데이터 실시간 전송</li><li>임계 온도 도달 시 Buzzer 경고</li><li>Node-RED → InfluxDB 데이터 저장 파이프라인</li><li>Grafana 실시간 모니터링 대시보드 구성</li></ul>
-          <p class="result caution"><strong>개발 범위</strong> 센서·DB·Grafana 기능은 완료했으며 외부 AI API 기반 예측 기능은 연동 단계까지 진행했습니다.</p>
+          <div class="visual-grid">
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/architecture.png" alt="IoT 시스템 구조도" loading="lazy"><figcaption>시스템 구조도</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/node-red-flow.png" alt="Node-RED 플로우" loading="lazy"><figcaption>Node-RED → InfluxDB 저장 플로우</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/grafana-warning.png" alt="Grafana 경고 온도 그래프" loading="lazy"><figcaption>Grafana 경고 구간 그래프</figcaption></figure>
+          </div>
+          <div class="cols">
+            <div><h4>시스템</h4><ul><li>ESP32 센서로 1~2초 간격 온도 수집</li><li>MQTT 기반 실시간 전송</li><li>임계 온도 도달 시 Buzzer 경고</li><li>Node-RED → InfluxDB → Grafana 파이프라인</li></ul></div>
+            <div><h4>담당 (팀장)</h4><ul><li>프로젝트 일정 계획·진행 관리</li><li>데이터 수집 및 모니터링</li><li>데이터 시각화 및 예측</li><li>Grok API 기반 AI 예측 연동</li></ul></div>
+          </div>
+          <p class="result caution"><strong>개발 범위</strong> 센서·DB·Grafana 경보 기능은 완료했습니다. AI 예측은 Node-RED에서 데이터가 <code>[object]</code> 형식으로 넘어가는 문제로 미완성입니다.</p>
+          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/iot" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/iot/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a></div>
         </article>
 
         <article class="project">
-          <div class="meta"><span>04</span><span>Robot Automation · Team</span></div>
+          <div class="meta"><span>05</span><span>Robot Automation · 2인 팀</span></div>
           <h3>OCR 기반 Dobot 로봇 자동화 시스템</h3>
           <p class="subtitle">문자를 인식해 조건에 따라 로봇 팔 동작을 자동 전환하는 「철거대장」 프로젝트</p>
           <div class="tags"><span>Dobot Magician Lite</span><span>DobotLab</span><span>OCR</span><span>Block Coding</span></div>
-          <figure class="visual-card visual-wide"><img class="project-shot" src="assets/dobot-visual.svg" alt="Dobot OCR 자동화 프로젝트 시각화" loading="lazy"><figcaption>OCR 판독 결과에 따라 보존/파괴 동작을 분기하는 로봇 자동화</figcaption></figure>
+          <div class="visual-grid">
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/dobot/pass-destroy-setup.jpg" alt="PASS와 Destroy 표식" loading="lazy"><figcaption>PASS / Destroy 표식 인식</figcaption></figure>
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/dobot/destroy-remove.jpg" alt="Destroy 인식 후 블록 제거" loading="lazy"><figcaption>Destroy 인식 → 블록 제거</figcaption></figure>
+            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/dobot/block-code.png" alt="DobotLab 블록코딩" loading="lazy"><figcaption>인식 → 판단 → 행동 블록코딩 루틴</figcaption></figure>
+          </div>
           <ul class="grid-list"><li>pass / destroy 문자 OCR 인식</li><li>인식 결과에 따른 조건 분기 로직 설계</li><li>Dobot 암 위치 제어 및 블록 제거 동작 구현</li><li>인식 → 판단 → 행동 반복 루틴 통합</li><li>조명·문자 크기에 따른 인식률 문제 테스트 및 조건 조정</li></ul>
+          <p class="result"><strong>구현 결과</strong> 조건 분기·블록 제거 동작 100%, OCR 문자 인식 목표 대비 80%</p>
+          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/dobot" target="_blank" rel="noreferrer">프로젝트 문서 →</a></div>
         </article>
 
         <article class="project">
-          <div class="meta"><span>05</span><span>Mobile · Personal</span></div>
-          <h3>Flutter 모바일 픽셀아트 앱</h3>
-          <p class="subtitle">모바일 환경에서 픽셀 그림을 제작하고 저장·출력하기 위한 개인 프로젝트</p>
-          <div class="tags"><span>Flutter</span><span>Dart</span><span>Android Studio</span><span>UI/UX</span></div>
-          <figure class="visual-card visual-wide"><img class="project-shot" src="assets/pixel-visual.svg" alt="Flutter 픽셀아트 앱 흐름 시각화" loading="lazy"><figcaption>신규 작성 / 저장 파일 → 캔버스 → 편집 및 저장 흐름</figcaption></figure>
-          <ul class="grid-list"><li>신규 작성 / 저장 이미지 불러오기 흐름 설계</li><li>픽셀 캔버스·펜·지우개·색상 선택 도구 설계</li><li>실행 취소·되돌리기·저장 Use Case 설계</li><li>밑그림 이미지 삽입 및 투명도 조절 기능 설계</li><li>완성 이미지 파일 출력 흐름 설계</li></ul>
-          <p class="result neutral"><strong>현재 정리 기준</strong> 기획·Use Case·Flutter 프로토타입 자료를 중심으로 작성했으며 구현 범위는 소스 검증 후 추가 업데이트 예정입니다.</p>
+          <div class="meta"><span>06</span><span>Mobile · Personal</span></div>
+          <h3>Flutter 픽셀아트 앱</h3>
+          <p class="subtitle">모바일·웹에서 픽셀 그림을 그리고 저장·불러오기·이미지 출력을 할 수 있는 개인 프로젝트</p>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>CustomPainter</span><span>SharedPreferences</span><span>image_picker</span></div>
+          <ul class="grid-list"><li>펜·지우개·BFS 기반 채우기(Flood Fill) 도구</li><li>히스토리 스택 기반 실행 취소·다시 실행 (Ctrl+Z / Ctrl+Y)</li><li>작품 JSON 직렬화 저장·불러오기·삭제 (모바일 파일 / 웹 SharedPreferences)</li><li>밑그림 이미지 삽입, 캔버스 비율 맞춤 자르기, 투명도 조절</li><li>RepaintBoundary로 격자 없이 PNG 내보내기, 확대·축소</li></ul>
+          <p class="result neutral"><strong>구현 범위</strong> 위 기능은 백업해 둔 소스 코드(lib/) 기준으로 정리했습니다.</p>
+          <div class="links"><a class="link" href="https://github.com/JHY0259/pixel-art-app" target="_blank" rel="noreferrer">소스 코드 보기 →</a></div>
         </article>
       </div>
     </section>

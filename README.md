@@ -4,10 +4,13 @@
 
 ## Projects
 1. FoodGuard — 외식업 식자재·발주 및 수요예측 통합 관리 시스템
-2. YOLOv8 기반 실시간 재활용 폐기물 분류 시스템
-3. IoT 온도 모니터링 시스템
-4. OCR 기반 Dobot 로봇 자동화 시스템
-5. Flutter 모바일 픽셀아트 앱
+2. 경남 이주자 맞춤형 생활권 탐색 AI — 제4회 경남 AI·SW 경진대회 대학부 입선 ([문서](docs/gyeongnam-ai/))
+3. YOLOv8 기반 실시간 재활용 폐기물 분류 시스템 ([문서](docs/recycling/))
+4. IoT 온도 모니터링 시스템 ([문서](docs/iot/))
+5. OCR 기반 Dobot 로봇 자동화 시스템 ([문서](docs/dobot/))
+6. Flutter 픽셀아트 앱
+
+`docs/`의 문서와 발표자료 PDF는 원본 보고서·발표자료를 다시 정리한 것으로, 팀원 실명과 연락처는 제외했습니다.
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → main / (root)

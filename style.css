@@ -14,3 +14,7 @@
 .lightbox p{color:#c8d2e2;margin:14px 0 0;text-align:center}
 .lightbox-close{position:fixed;top:22px;right:28px;border:0;background:rgba(255,255,255,.1);color:white;width:44px;height:44px;border-radius:50%;font-size:30px;line-height:1;cursor:pointer}
 @media(max-width:850px){.visual-grid{grid-template-columns:1fr}.visual-grid .visual-card img,.visual-wide img{aspect-ratio:auto}}
+.visual-card.fit img{object-fit:contain;background:#f4f6f9}
+.links{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px}
+.links .link{margin-top:0}
+.result code{font-size:.85em;padding:1px 5px;border-radius:5px;background:rgba(255,255,255,.08)}
