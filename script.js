@@ -3,10 +3,11 @@
 const GH = 'https://github.com/JHY0259/portfolio/tree/main/docs/';
 const A = 'assets/projects/';
 
-/* cat: web | ai | iot | mobile, award: true → also listed under 수상 */
+/* cat: web | ai | iot | mobile, award: true → also listed under 수상
+   tone: cover color · photo: cover shows two tilted photos instead of a browser window (ar = photo aspect) */
 const projects = [
   {
-    id: 'foodguard', cat: ['web', 'ai'], label: '웹 · AI', badge: 'Capstone',
+    id: 'foodguard', cat: ['web', 'ai'], label: '웹 · AI', badge: 'Capstone', tone: 'web', wide: true,
     title: 'FoodGuard — AI 식자재 관리', team: '6인 팀 · PM·배포 · 2026.03~12',
     summary: 'AI 수요 예측으로 발주·재고·폐기·기부까지 한 흐름으로 관리하는 외식업 플랫폼 (AWS 운영 중)',
     url: 'foodguard.duckdns.org',
@@ -33,10 +34,10 @@ const projects = [
     links: [['운영 중인 서비스', 'https://foodguard.duckdns.org'], ['팀 저장소', 'https://github.com/Food-G/FoodGuard'], ['본인 브랜치 (jhy)', 'https://github.com/Food-G/FoodGuard/tree/jhy'], ['프로젝트 문서', GH + 'foodguard'], ['결과발표 PDF', 'docs/foodguard/slides.pdf']],
   },
   {
-    id: 'gyeongnam', cat: ['ai', 'web'], award: true, label: 'AI Agent', badge: '🏅 입선',
+    id: 'gyeongnam', cat: ['ai', 'web'], award: true, label: 'AI Agent', badge: '🏅 입선', tone: 'award',
     title: '경남 이주자 맞춤형 생활권 탐색 AI', team: '3인 팀 · 2026.10',
     summary: '공공데이터로 경남 22개 지역을 비교하고 실제 위치 주변 시설까지 확인하는 AI Agent',
-    url: 'github.com/asdqw1234561-cmyk/…team_goyogoyo',
+    url: 'github.com/asdqw1234561-cmyk/…team_goyogoyo', pos: 'center',
     tags: ['Python', 'Streamlit', 'Folium', 'Ollama', 'MCP', '공공데이터 API'],
     images: [
       [A + 'gyeongnam-ai/region-compare.jpg', '시 지역 7곳 비교 · 최적·균형·대안 후보 지도'],
@@ -53,10 +54,10 @@ const projects = [
     links: [['소스 코드', 'https://github.com/asdqw1234561-cmyk/Gyeongnam-AI-SW-Competition-team_goyogoyo'], ['프로젝트 문서', GH + 'gyeongnam-ai'], ['발표자료 PDF', 'docs/gyeongnam-ai/slides.pdf'], ['기술설명서 PDF', 'docs/gyeongnam-ai/tech-spec.pdf']],
   },
   {
-    id: 'recycling', cat: ['ai'], label: 'AI · Vision', badge: '2인 팀',
+    id: 'recycling', cat: ['ai'], label: 'AI · Vision', badge: '2인 팀', tone: 'ai',
     title: 'YOLOv8 실시간 재활용 폐기물 분류', team: '2인 팀 · 2025.12',
     summary: '웹캠 영상을 분석해 재활용품을 탐지·분류하고 결과를 기록하는 「분리수거 판독기」',
-    url: 'localhost:5000 · 분리수거 판독기', pos: 'center 70%',
+    url: 'localhost:5000 · 분리수거 판독기', pos: 'center 60%',
     tags: ['Python', 'YOLOv8n', 'OpenCV', 'Flask', 'Roboflow'],
     images: [
       [A + 'recycling/detection.jpg', '실시간 탐지 (glass 0.74 · metal 0.74)'],
@@ -73,10 +74,10 @@ const projects = [
     links: [['프로젝트 문서', GH + 'recycling'], ['발표자료 PDF', 'docs/recycling/slides.pdf']],
   },
   {
-    id: 'iot', cat: ['iot'], label: 'IoT', badge: '팀장',
+    id: 'iot', cat: ['iot'], label: 'IoT', badge: '팀장', tone: 'iot',
     title: 'IoT 온도 모니터링 시스템', team: '3인 팀 · 팀장 · 2025.06',
     summary: '멀티탭 과열을 미리 감지하기 위해 센서 데이터를 수집·저장·시각화하고 경고하는 시스템',
-    url: 'grafana · node-red',
+    url: 'grafana · node-red', pos: 'center',
     tags: ['ESP32', 'MQTT', 'Node-RED', 'InfluxDB', 'Grafana'],
     images: [
       [A + 'iot/architecture.png', '시스템 구조도'],
@@ -94,9 +95,9 @@ const projects = [
     links: [['프로젝트 문서', GH + 'iot'], ['발표자료 PDF', 'docs/iot/slides.pdf']],
   },
   {
-    id: 'dobot', cat: ['iot'], label: '로봇 자동화', badge: '2인 팀',
+    id: 'dobot', cat: ['iot'], label: '로봇 자동화', badge: '2인 팀', tone: 'robot', photo: '4/3',
     title: 'OCR 기반 Dobot 로봇 자동화', team: '2인 팀 · 2026.06',
-    summary: '문자를 인식해 조건에 따라 로봇 팔 동작을 자동 전환하는 「철거대장」 프로젝트',
+    summary: '문자를 인식해 조건에 따라 로봇 팔 동작을 자동 전환하는 「철거대장」 1단계 프로젝트',
     url: 'DobotLab · Magician Lite', pos: 'center',
     tags: ['Dobot Magician Lite', 'DobotLab', 'OCR', 'Block Coding'],
     images: [
@@ -113,7 +114,28 @@ const projects = [
     links: [['프로젝트 문서', GH + 'dobot']],
   },
   {
-    id: 'pixel', cat: ['web', 'mobile'], label: '웹 · 모바일', badge: 'Live Demo',
+    id: 'demolition', cat: ['iot', 'ai'], label: '로봇 · Vision', badge: '팀장', tone: 'robot', photo: '17/20',
+    title: '철거대장 — TIKI-MINI 자율주행', team: '2인 팀 · 팀장 · 2026.11',
+    summary: 'Dobot 로봇팔 프로젝트를 확장해, 위험 표시를 피해 목표 지점까지 스스로 주행하는 축소 모형 철거 로봇',
+    url: 'TIKI-MINI · Picamera2 · OpenCV',
+    tags: ['Python', 'OpenCV', 'PID 제어', 'YOLO', 'Picamera2', 'TIKI-MINI'],
+    images: [
+      [A + 'demolition/track-overview.jpg', '모형 맵 · 검은 주행선과 노란 위험 표시'],
+      [A + 'demolition/line-follow.jpg', '주행선을 따라 이동하는 TIKI-MINI'],
+      [A + 'demolition/approach.jpg', '교차로 접근 · 3프레임 연속 확인 후 정지'],
+      [A + 'demolition/close-up.jpg', 'TIKI-MINI 카메라 시점 정면'],
+    ],
+    sections: [
+      ['프로젝트', '4학년 1학기 Dobot OCR 로봇팔(「철거대장」 1단계)에 이어, 철거할 대상까지 로봇이 스스로 찾아가게 만든 2단계입니다. 해체·철거 공사의 사고를 줄이자는 목표로, 인식 → 판단 → 행동 흐름을 로봇팔에서 이동 로봇으로 넓혔습니다. 2인 팀의 팀장으로 진행했습니다.'],
+      ['구현 내용 (팀)', ['Picamera2 영상을 HSV로 변환해 검은 주행선 무게중심을 구하고, PID 제어로 좌우 모터 출력 조절', '교차로: 3구역 검은선 비율로 감지, 3프레임 연속 확인 후 정지 → 정면·좌·우를 확인해 위험 표시 없는 방향 선택', '노란 위험 표시 감지 시 즉시 정지, YOLO로 균열·깨짐·패임·오염 4종 결함 검출 (정지 후 추론으로 지연 충돌 방지)', '파란 목표 표시에서 정지 → 도착 사진·JSON 저장으로 Dobot OCR 단계에 인계, 모든 판단을 로그로 기록']],
+      ['문제와 해결', ['조명에 따라 색 인식이 흔들림 → 색 범위·인식 영역 조정', '각도 센서가 없어 회전을 시간으로만 제어 → 반복 측정으로 90도 회전 시간을 1.5초로 보정', '판단이 불확실하면 무리하게 진행하지 않고 정지하도록 설계']],
+    ],
+    result: '목표지점 자율주행 90% · 위험 요소 인식·회피 70% · Dobot 연계 50% (도착 정보 인계까지 구현, 로봇팔 실제 연동은 다음 과제)',
+    caution: true,
+    links: [['프로젝트 문서', GH + 'demolition']],
+  },
+  {
+    id: 'pixel', cat: ['web', 'mobile'], label: '웹 · 모바일', badge: 'Live Demo', tone: 'mobile', wide: true,
     title: '픽셀아트 에디터 → Pixel Atelier', team: '개인 · 2025.06 → 2026.10',
     summary: 'Flutter 픽셀아트 앱을 레이어·보호 영역·AI 수정안을 지원하는 웹 에디터로 확장',
     url: 'jhy0259.github.io/pixel-atelier',
@@ -139,23 +161,31 @@ const ext = (href) => /^https?:/.test(href);
 
 /* ---------- cards ---------- */
 const cardsEl = $('cards');
-projects.forEach((p) => {
-  const card = el('button', 'card');
+projects.forEach((p, i) => {
+  const card = el('button', p.wide ? 'card wide' : 'card');
   card.type = 'button';
   card.dataset.id = p.id;
   card.dataset.cat = [...p.cat, p.award ? 'award' : ''].join(' ');
   card.setAttribute('aria-label', `${p.title} 자세히 보기`);
-  const main = p.cat[0];
+  const main = p.tone === 'robot' ? 'robot' : p.cat[0];
+  const no = String(i + 1).padStart(2, '0');
+  const art = p.photo
+    ? `<figure class="cover-photo back" style="--ar:${p.photo}"><img src="${p.images[1][0]}" alt="" loading="lazy"></figure>
+       <figure class="cover-photo front" style="--ar:${p.photo}"><img src="${p.images[0][0]}" alt="" loading="lazy"></figure>
+       <div class="cover-tags">${p.tags.slice(0, 2).map((t) => `<span>${esc(t)}</span>`).join('')}</div>`
+    : `<div class="cover-win"${p.pos ? ` style="--pos:${p.pos}"` : ''}><div class="cover-bar"><i></i><i></i><i></i></div><img src="${p.images[0][0]}" alt="" loading="lazy"></div>`;
   card.innerHTML = `
-    <div class="card-thumb${p.contain ? ' contain' : ''}"${p.pos ? ` style="--pos:${p.pos}"` : ''}>
-      <img src="${p.images[0][0]}" alt="" loading="lazy">
+    <div class="cover tone-${p.tone}">
+      <span class="cover-no">${no}</span>
+      ${art}
       <span class="badge${p.award ? ' award' : ''}">${esc(p.badge)}</span>
     </div>
     <div class="card-body">
       <span class="card-cat cat-${main}">${esc(p.label)}</span>
       <h3 class="card-title">${esc(p.title)}</h3>
       <p class="card-desc">${esc(p.summary)}</p>
-      <div class="card-foot"><span>${esc(p.team)}</span><b>자세히 →</b></div>
+      ${p.wide ? `<div class="chips card-chips">${p.tags.slice(0, 6).map((t) => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
+      <div class="card-foot"><span>${esc(p.team)}</span><span class="more">자세히 보기 <i aria-hidden="true">→</i></span></div>
     </div>`;
   card.addEventListener('click', () => openProject(p.id));
   cardsEl.append(card);
@@ -175,11 +205,22 @@ filters.forEach((f) => {
 
 /* ---------- modal ---------- */
 const modal = $('modal');
+let current = null; let currentIdx = 0;
 function showImage(p, i) {
+  const n = p.images.length;
+  i = (i + n) % n; current = p; currentIdx = i;
   const [src, cap] = p.images[i];
   $('m-main').src = src; $('m-main').alt = cap; $('m-main-link').href = src; $('m-caption').textContent = cap;
-  $('m-thumbs').querySelectorAll('button').forEach((b, j) => b.classList.toggle('active', i === j));
+  $('m-count').textContent = `${i + 1} / ${n}`;
+  $('m-thumbs').querySelectorAll('button').forEach((b, j) => { b.classList.toggle('active', i === j); b.setAttribute('aria-current', i === j); });
 }
+const step = (d) => { if (current) showImage(current, currentIdx + d); };
+$('m-prev').addEventListener('click', () => step(-1));
+$('m-next').addEventListener('click', () => step(1));
+modal.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+});
 function openProject(id, push = true) {
   const p = projects.find((x) => x.id === id);
   if (!p) return;
@@ -194,11 +235,12 @@ function openProject(id, push = true) {
   const thumbs = $('m-thumbs'); thumbs.replaceChildren();
   p.images.forEach(([src, cap], i) => {
     const b = el('button'); b.type = 'button'; b.setAttribute('aria-label', cap);
-    b.innerHTML = `<img src="${src}" alt="" loading="lazy">`;
+    b.innerHTML = `<img src="${src}" alt="" loading="lazy"><b>${i + 1}</b>`;
     b.addEventListener('click', () => showImage(p, i));
     thumbs.append(b);
   });
   thumbs.hidden = p.images.length < 2;
+  $('m-prev').hidden = $('m-next').hidden = $('m-count').hidden = p.images.length < 2;
   showImage(p, 0);
   if (!modal.open) modal.showModal();
   modal.querySelector('.modal-body').scrollTop = 0; modal.querySelector('.modal-inner').scrollTop = 0;

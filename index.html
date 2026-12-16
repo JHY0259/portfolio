@@ -10,7 +10,7 @@
   <title>지현윤 | Developer Portfolio</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css?v=20261217">
+  <link rel="stylesheet" href="style.css?v=20261217c">
 </head>
 <body>
   <header class="topbar" id="topbar">
@@ -45,12 +45,12 @@
         <h1><span class="h1-light">JIHYUN</span><span class="h1-accent">YOON</span></h1>
         <p class="hero-lead">문제를 발견하고, 직접 구현하며 배우는 개발자 <strong>지현윤</strong>입니다.</p>
         <div class="hero-actions">
-          <a class="pill-btn dark lg" href="#portfolio">프로젝트 보기</a>
+          <a class="pill-btn primary lg" href="#portfolio">프로젝트 보기</a>
           <a class="pill-btn glass lg" href="https://jhy0259.github.io/pixel-atelier/" target="_blank" rel="noreferrer">▶ 데모 실행</a>
         </div>
       </div>
       <dl class="hero-stats">
-        <div><dt>Projects</dt><dd>6</dd></div>
+        <div><dt>Projects</dt><dd>7</dd></div>
         <div><dt>Award</dt><dd>1</dd></div>
         <div><dt>Tests passed</dt><dd>539</dd></div>
       </dl>
@@ -151,27 +151,37 @@
         <h2 class="section-title">걸어온 길</h2>
       </div>
       <ol class="timeline">
-        <li><time>2021.03</time><div><h3>창신대학교 컴퓨터공학 입학</h3></div></li>
-        <li><time>2025.06</time><div><h3>Flutter 픽셀아트 앱</h3><p>개인 프로젝트 · 그리기·채우기·실행 취소·저장</p></div></li>
-        <li><time>2025.06</time><div><h3>IoT 온도 모니터링 시스템 <em>팀장</em></h3><p>ESP32 · MQTT · Node-RED · InfluxDB · Grafana</p></div></li>
-        <li><time>2025.12</time><div><h3>YOLOv8 재활용 폐기물 분류 시스템</h3><p>약 9,000장 학습 · Flask 실시간 탐지</p></div></li>
-        <li><time>2026.06</time><div><h3>OCR 기반 Dobot 로봇 자동화</h3><p>인식 → 판단 → 행동 자동화 루틴</p></div></li>
-        <li class="hl"><time>2026.10</time><div><h3>제4회 경남 AI·SW 경진대회 입선</h3><p>경남 이주자 맞춤형 생활권 탐색 AI · 테스트 539건 통과</p></div></li>
-        <li><time>2026.10</time><div><h3>Pixel Atelier 웹 에디터</h3><p>Flutter 앱을 웹으로 확장 · 라이브 데모 공개</p></div></li>
-        <li><time>2026.11</time><div><h3>FoodGuard AWS 배포·운영 시작 <em>PM·배포</em></h3><p>EC2 · Docker Compose · HTTPS · PWA</p></div></li>
-        <li><time>2026.12</time><div><h3>FoodGuard 캡스톤디자인 결과발표</h3><p>AI 수요 예측·발주·폐기 관리 플랫폼 · 6인 팀</p></div></li>
-        <li><time>2027.02</time><div><h3>졸업 예정</h3></div></li>
+        <li class="tl-year"><span>2021</span></li>
+        <li class="k-edu"><time>2021.03</time><div><span class="tl-kind">학력</span><h3>창신대학교 컴퓨터공학 입학</h3><p>Python 기초 · 창의적 사고와 코딩</p></div></li>
+        <li class="tl-year"><span>2022–23</span></li>
+        <li class="k-etc"><time>2022–2023</time><div><span class="tl-kind">휴학</span><h3>휴학 · 군 복무</h3></div></li>
+        <li class="tl-year"><span>2024</span></li>
+        <li class="k-edu"><time>2024.03</time><div><span class="tl-kind">학력</span><h3>복학 (2학년)</h3></div></li>
+        <li class="k-proj"><time>2024.06</time><div><span class="tl-kind">프로젝트</span><h3>아두이노 가스 경보 장치 「LPG킴이」</h3><p>설계프로젝트 I · 4인 팀 · 가스·온도 감지 → 부저·FND 표시</p></div></li>
+        <li class="tl-year"><span>2025</span></li>
+        <li class="k-proj"><time>2025.06</time><div><span class="tl-kind">프로젝트</span><h3>Flutter 픽셀아트 앱</h3><p>개인 프로젝트 · 그리기·채우기·실행 취소·저장</p></div></li>
+        <li class="k-proj"><time>2025.06</time><div><span class="tl-kind">프로젝트</span><h3>IoT 온도 모니터링 시스템 <em>팀장</em></h3><p>ESP32 · MQTT · Node-RED · InfluxDB · Grafana</p></div></li>
+        <li class="k-work"><time>2025.07</time><div><span class="tl-kind">현장실습</span><h3>현장실습 · 주식회사 뎁스 (2025.06.25 – 07.25)</h3><p>화재 감지 카메라의 위치 추정 기술 조사 · OpenCV 카메라 캘리브레이션 실험 · 세미나 3회 발표</p></div></li>
+        <li class="k-proj"><time>2025.12</time><div><span class="tl-kind">프로젝트</span><h3>YOLOv8 재활용 폐기물 분류 시스템</h3><p>약 9,000장 학습 · Flask 실시간 탐지</p></div></li>
+        <li class="tl-year"><span>2026</span></li>
+        <li class="k-proj"><time>2026.06</time><div><span class="tl-kind">프로젝트</span><h3>「철거대장」 1단계 · OCR 기반 Dobot 로봇팔</h3><p>인식 → 판단 → 행동 자동화 루틴</p></div></li>
+        <li class="k-award"><time>2026.10</time><div><span class="tl-kind">수상</span><h3>제4회 경남 AI·SW 경진대회 입선</h3><p>경남 이주자 맞춤형 생활권 탐색 AI · 테스트 539건 통과</p></div></li>
+        <li class="k-proj"><time>2026.10</time><div><span class="tl-kind">프로젝트</span><h3>Pixel Atelier 웹 에디터</h3><p>Flutter 앱을 웹으로 확장 · 라이브 데모 공개</p></div></li>
+        <li class="k-proj"><time>2026.11</time><div><span class="tl-kind">프로젝트</span><h3>FoodGuard AWS 배포·운영 시작 <em>PM·배포</em></h3><p>EC2 · Docker Compose · HTTPS · PWA</p></div></li>
+        <li class="k-proj"><time>2026.11</time><div><span class="tl-kind">프로젝트</span><h3>「철거대장」 2단계 · TIKI-MINI 자율주행 <em>팀장</em></h3><p>OpenCV 라인 추종 · PID 제어 · YOLO 결함 검출 · Dobot 인계</p></div></li>
+        <li class="k-proj"><time>2026.12</time><div><span class="tl-kind">프로젝트</span><h3>FoodGuard 캡스톤디자인 결과발표</h3><p>AI 수요 예측·발주·폐기 관리 플랫폼 · 6인 팀</p></div></li>
+        <li class="tl-year"><span>2027</span></li>
+        <li class="k-edu"><time>2027.02</time><div><span class="tl-kind">학력</span><h3>졸업 예정</h3></div></li>
       </ol>
     </section>
 
     <!-- CONTACT -->
     <section class="contact">
-      <div class="hero-bg soft" aria-hidden="true"><span class="blob b1"></span><span class="blob b3"></span><span class="blob b4"></span></div>
       <div class="contact-inner">
-        <p class="section-eyebrow">CONTACT</p>
+        <p class="section-eyebrow light">CONTACT</p>
         <h2>더 자세한 코드는<br>GitHub에서 확인할 수 있습니다.</h2>
         <div class="hero-actions center">
-          <a class="pill-btn dark lg" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub 바로가기 ↗</a>
+          <a class="pill-btn light lg" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub 바로가기 ↗</a>
         </div>
       </div>
     </section>
@@ -187,9 +197,14 @@
     <div class="modal-inner">
       <button class="modal-close" type="button" aria-label="닫기" data-close>×</button>
       <div class="modal-media">
-        <div class="browser">
-          <div class="browser-bar"><i></i><i></i><i></i><span id="m-url">project</span></div>
-          <a id="m-main-link" href="#" target="_blank" rel="noreferrer" title="원본 이미지 열기"><img id="m-main" alt=""></a>
+        <div class="m-stage">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span id="m-url">project</span></div>
+            <a id="m-main-link" href="#" target="_blank" rel="noreferrer" title="원본 이미지 열기"><img id="m-main" alt=""></a>
+          </div>
+          <button class="m-nav prev" id="m-prev" type="button" aria-label="이전 사진">‹</button>
+          <button class="m-nav next" id="m-next" type="button" aria-label="다음 사진">›</button>
+          <span class="m-count" id="m-count" aria-live="polite"></span>
         </div>
         <p class="modal-caption" id="m-caption"></p>
         <div class="thumbs" id="m-thumbs"></div>
@@ -206,6 +221,6 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=20261217"></script>
+  <script src="script.js?v=20261217c"></script>
 </body>
 </html>
