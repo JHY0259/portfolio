@@ -66,7 +66,8 @@ const projects = [
       [A + 'recycling/result-chart.png', '누적 분류 결과 175건 시각화'],
     ],
     sections: [
-      ['구현 내용', ['약 9,000장의 Roboflow 데이터셋으로 YOLOv8n 학습', 'OpenCV 기반 실시간 웹캠 프레임 처리', '탐지 클래스·Bounding Box·신뢰도 표시', 'Flask로 AI 모델과 웹 화면 연동', '탐지 결과 CSV 저장 및 누적 분류 결과 시각화']],
+      ['본인 역할 — 개발환경 · 구성 설계 · 발표', ['Jetson Nano·Python·OpenCV·YOLOv8 개발환경 구축', '시스템 구성도와 간이 차트 작성, 제안서·발표자료(PPT) 제작', '재활용률 통계·관련 기술 동향 조사로 제안 배경 정리']],
+      ['팀 전체 구현', ['약 9,000장의 Roboflow 데이터셋으로 YOLOv8n 학습', 'OpenCV 기반 실시간 웹캠 프레임 처리', '탐지 클래스·Bounding Box·신뢰도 표시', 'Flask로 AI 모델과 웹 화면 연동', '탐지 결과 CSV 저장 및 누적 분류 결과 시각화']],
     ],
     result: '실시간 탐지·분류, CSV 저장, 누적 시각화 구현 (모니터링 화면 목표 대비 80%) · Jetson Nano 이식은 용량 문제로 다음 과제로 남김',
     links: [['프로젝트 문서', GH + 'recycling'], ['발표자료 PDF', 'docs/recycling/slides.pdf']],
