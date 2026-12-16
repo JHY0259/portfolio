@@ -3,184 +3,207 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="지현윤 개발 포트폴리오">
+  <meta name="description" content="지현윤 개발 포트폴리오 — 웹, AI Agent, 컴퓨터 비전, IoT, 모바일 프로젝트">
+  <meta property="og:title" content="지현윤 | Developer Portfolio">
+  <meta property="og:description" content="웹, AI Agent, 컴퓨터 비전, IoT, 모바일 프로젝트 포트폴리오">
+  <meta property="og:image" content="https://jhy0259.github.io/portfolio/assets/projects/gyeongnam-ai/region-compare.jpg">
   <title>지현윤 | Developer Portfolio</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <a class="logo" href="#top">JHY<span>.</span></a>
-    <nav>
-      <a href="#about">소개</a>
-      <a href="#skills">기술</a>
-      <a href="#projects">프로젝트</a>
-      <a href="#contact">연락</a>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="맨 위로">JHY<span>.</span>PORTFOLIO</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#profile">Profile</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#skills">Skills</a>
+      <a href="#timeline">Timeline</a>
     </nav>
+    <a class="pill-btn dark sm" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub ↗</a>
   </header>
 
   <main id="top">
-    <section class="hero section">
-      <div>
+    <!-- HERO -->
+    <section class="hero" aria-label="소개">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+        <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span><span class="spark s5"></span>
+      </div>
+      <ul class="keywords" aria-hidden="true">
+        <li class="k1">React · Spring Boot</li>
+        <li class="k2">AI Agent</li>
+        <li class="k3">YOLOv8</li>
+        <li class="k4">IoT · MQTT</li>
+        <li class="k5">Flutter</li>
+        <li class="k6">Canvas API</li>
+        <li class="k7">Robot · OCR</li>
+      </ul>
+      <div class="hero-inner">
         <p class="eyebrow">COMPUTER ENGINEERING · DEVELOPER PORTFOLIO</p>
-        <h1>문제를 발견하고,<br><span>직접 구현하며 배우는</span><br>개발자 지현윤입니다.</h1>
-        <p class="lead">웹 개발, AI Agent, AI 객체 탐지, IoT 데이터 처리, 로봇 자동화, 모바일 앱 프로젝트를 통해 아이디어를 실제 기능으로 구현해 왔습니다.</p>
-        <div class="actions">
-          <a class="btn primary" href="#projects">프로젝트 보기</a>
-          <a class="btn" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub</a>
+        <h1><span class="h1-light">JIHYUN</span><span class="h1-accent">YOON</span></h1>
+        <p class="hero-lead">문제를 발견하고, 직접 구현하며 배우는 개발자 <strong>지현윤</strong>입니다.</p>
+        <div class="hero-actions">
+          <a class="pill-btn dark lg" href="#portfolio">프로젝트 보기</a>
+          <a class="pill-btn glass lg" href="https://jhy0259.github.io/pixel-atelier/" target="_blank" rel="noreferrer">▶ 데모 실행</a>
         </div>
       </div>
-      <aside class="summary">
-        <div><strong>6</strong><span>Projects · 1 Award</span></div>
-        <div><strong>Web · AI · IoT</strong><span>Areas</span></div>
-        <div><strong>Team + Personal</strong><span>Experience</span></div>
-      </aside>
+      <dl class="hero-stats">
+        <div><dt>Projects</dt><dd>6</dd></div>
+        <div><dt>Award</dt><dd>1</dd></div>
+        <div><dt>Tests passed</dt><dd>539</dd></div>
+      </dl>
     </section>
 
-    <section id="about" class="section">
-      <div class="heading">
-        <p class="eyebrow">ABOUT</p>
-        <h2>기술을 나열하기보다<br>구현 과정으로 설명합니다.</h2>
-      </div>
-      <div class="cards three">
-        <article class="card"><span>01</span><h3>전공</h3><p>창신대학교 컴퓨터공학 전공</p></article>
-        <article class="card"><span>02</span><h3>개발 방식</h3><p>기능 구현 → 테스트 → 오류 확인 → 개선 과정을 반복하며 완성도를 높입니다.</p></article>
-        <article class="card"><span>03</span><h3>프로젝트 경험</h3><p>팀 협업 프로젝트와 개인 기획·설계 프로젝트를 함께 경험했습니다.</p></article>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="heading"><p class="eyebrow">SKILLS</p><h2>프로젝트에서 사용한 기술</h2></div>
-      <div class="cards two">
-        <article class="card"><h3>Languages</h3><div class="tags"><span>Python</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>C/C++</span></div></article>
-        <article class="card"><h3>Web / App</h3><div class="tags"><span>React</span><span>Spring Boot</span><span>Flask</span><span>FastAPI</span><span>Streamlit</span><span>Flutter</span></div></article>
-        <article class="card"><h3>AI / Vision</h3><div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span><span>OCR</span><span>Ollama</span><span>MCP</span></div></article>
-        <article class="card"><h3>IoT / Data / Tools</h3><div class="tags"><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>Git</span><span>GitHub</span></div></article>
-      </div>
-      <p class="note">※ 프로젝트 전체 기술과 개인 담당 기술은 프로젝트 설명에서 구분했습니다.</p>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="heading"><p class="eyebrow">PROJECTS</p><h2>프로젝트 경험</h2><p>실제 구현 범위와 개인 기여를 중심으로 정리했습니다.</p></div>
-
-      <div class="projects">
-        <article class="project featured">
-          <div class="meta"><span>01</span><span>Capstone · Team</span></div>
-          <h3>FoodGuard</h3>
-          <p class="subtitle">외식업 식자재·발주 및 수요예측 통합 관리 시스템</p>
-          <div class="tags"><span>React</span><span>TypeScript</span><span>Spring Boot</span><span>REST API</span><span>Git/GitHub</span></div>
-          <div class="visual-grid visual-grid-foodguard">
-            <figure class="visual-card"><img class="project-shot" src="https://raw.githubusercontent.com/Food-G/FoodGuard/jhy/%EC%BA%A1%EC%8A%A4%ED%86%A4%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%ED%99%88%ED%99%94%EB%A9%B4.png" alt="FoodGuard 홈 화면" loading="lazy"><figcaption>FoodGuard 홈 대시보드</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="https://raw.githubusercontent.com/Food-G/FoodGuard/jhy/%EC%BA%A1%EC%8A%A4%ED%86%A4%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/%EC%95%8C%EB%A6%BC%ED%99%94%EB%A9%B4.png" alt="FoodGuard 알림 화면" loading="lazy"><figcaption>발주·알림 UI</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="https://raw.githubusercontent.com/Food-G/FoodGuard/jhy/%EC%BA%A1%EC%8A%A4%ED%86%A4%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/AI%EC%88%98%EC%9A%94%EC%98%88%EC%B8%A1.png" alt="FoodGuard AI 수요예측 화면" loading="lazy"><figcaption>AI 수요예측 화면</figcaption></figure>
+    <!-- PROFILE -->
+    <section class="section" id="profile">
+      <div class="profile">
+        <aside class="profile-card">
+          <div class="avatar" aria-hidden="true">JHY</div>
+          <h2>지현윤</h2>
+          <p class="role">Developer · Computer Engineering</p>
+          <ul class="profile-meta">
+            <li><span>학교</span>창신대학교 컴퓨터공학 (4년제)</li>
+            <li><span>재학</span>2021.03 ~ 2027.02 졸업예정</li>
+            <li><span>수상</span>제4회 경남 AI·SW 경진대회 입선</li>
+          </ul>
+          <div class="profile-links">
+            <a href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="#portfolio">Projects ↓</a>
           </div>
-          <div class="cols">
-            <div><h4>프로젝트</h4><p>판매·재고·식자재 발주와 AI 수요 예측을 하나의 서비스에서 관리하는 팀 프로젝트입니다.</p></div>
-            <div><h4>담당 기능</h4><ul><li>식자재 발주 신청 UI 구현</li><li>발주 승인·발송 단계 알림 로직 연동</li><li>미읽음 알림 뱃지 및 주기적 조회 기능 구현</li><li>읽음/삭제 UX 분리 및 재오픈 오류 수정</li><li>발주 신청자 본인에게 발생하던 불필요 알림 제거</li></ul></div>
+        </aside>
+        <div class="profile-body">
+          <p class="section-eyebrow">PROFILE</p>
+          <h2 class="section-title">기술을 나열하기보다<br>구현 과정으로 설명합니다.</h2>
+          <p class="profile-text">React·TypeScript·Spring Boot 기반 팀 프로젝트에서 발주·알림 기능을 개발하고 오류를 개선했으며, YOLOv8·OpenCV 객체 탐지, ESP32·MQTT IoT 모니터링, 공공데이터 기반 AI Agent까지 여러 분야를 직접 구현해 보았습니다. 기능 구현 → 테스트 → 오류 확인 → 개선을 반복하며 완성도를 높입니다.</p>
+          <div class="value-grid">
+            <article><span>01</span><h3>끝까지 구현</h3><p>기획·설계에서 멈추지 않고 실제로 동작하는 결과물과 데모로 확인합니다.</p></article>
+            <article><span>02</span><h3>검증 가능한 AI</h3><p>AI는 해석·계획을, 수치 계산과 검증은 코드가 맡도록 역할을 나눕니다.</p></article>
+            <article><span>03</span><h3>정직한 기록</h3><p>팀 프로젝트는 개인 담당 범위를 구분하고, 미완성 기능은 그대로 밝힙니다.</p></article>
           </div>
-          <a class="link" href="https://github.com/Food-G/FoodGuard/tree/jhy" target="_blank" rel="noreferrer">jhy 브랜치 보기 →</a>
-        </article>
-
-        <article class="project featured">
-          <div class="meta"><span>02</span><span>🏅 입선 · AI Agent · 3인 팀</span></div>
-          <h3>경남 이주자 맞춤형 생활권 탐색 AI</h3>
-          <p class="subtitle">제4회 경남 AI·SW 경진대회 대학부 입선 · 공공데이터로 경남 22개 지역을 비교하고 실제 위치 주변 시설까지 확인하는 AI Agent</p>
-          <div class="tags"><span>Python</span><span>Streamlit</span><span>Folium</span><span>Ollama</span><span>MCP</span><span>공공데이터 API</span></div>
-          <div class="visual-grid">
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/gyeongnam-ai/region-compare.jpg" alt="경남 시 지역 비교 결과 지도" loading="lazy"><figcaption>시 지역 7곳 비교 · 최적·균형·대안 후보 지도</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/gyeongnam-ai/location-search.jpg" alt="위치 기반 주변시설 탐색" loading="lazy"><figcaption>반경 내 버스정류장·편의점 탐색</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/gyeongnam-ai/agent-architecture.png" alt="Agent 구조" loading="lazy"><figcaption>Agent 구조: AI는 해석·계획, 계산은 Python</figcaption></figure>
-          </div>
-          <div class="cols">
-            <div><h4>프로젝트</h4><p>구·시·군을 같은 행정유형끼리 나누고, 교통·의료·생활편의 시설을 인구 1만 명당으로 환산·정규화해 사용자가 승인한 가중치로 비교합니다. 8일 동안 개발했고, 팀 저장소 커밋 100건 중 85건을 작성했습니다.</p></div>
-            <div><h4>구현 내용</h4><ul><li>AI 요청 해석 → 사용자 승인 → Planner → Python 검증으로 이어지는 Agent 흐름</li><li>최적·균형·대안 후보 선정과 Critic 검증(근소차, 한 축 의존, 설명 사실 대조)</li><li>자연어 피드백을 축·방향으로만 추출해 Python 규칙으로 재평가</li><li>MCP 기반 위치 탐색 Agent와 답변 수치 대조(최대 3회 재작성)</li><li>자동화 테스트 539건 통과</li></ul></div>
-          </div>
-          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/gyeongnam-ai" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/gyeongnam-ai/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a><a class="link" href="docs/gyeongnam-ai/tech-spec.pdf" target="_blank" rel="noreferrer">기술설명서 PDF →</a><a class="link" href="https://github.com/asdqw1234561-cmyk/Gyeongnam-AI-SW-Competition-team_goyogoyo" target="_blank" rel="noreferrer">소스 코드 →</a></div>
-        </article>
-
-        <article class="project">
-          <div class="meta"><span>03</span><span>AI · 2인 팀</span></div>
-          <h3>YOLOv8 기반 실시간 재활용 폐기물 분류 시스템</h3>
-          <p class="subtitle">웹캠 영상을 분석해 재활용품을 탐지·분류하고 결과를 기록하는 「분리수거 판독기」</p>
-          <div class="tags"><span>Python</span><span>YOLOv8n</span><span>OpenCV</span><span>Flask</span><span>Roboflow</span></div>
-          <div class="visual-grid">
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/recycling/detection.jpg" alt="실시간 재활용품 탐지 화면" loading="lazy"><figcaption>실시간 탐지 (glass 0.74 · metal 0.74)</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/recycling/training-curves.png" alt="YOLOv8n 학습 곡선" loading="lazy"><figcaption>학습 곡선 (loss · precision · recall · mAP)</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/recycling/result-chart.png" alt="누적 분류 결과 원형 그래프" loading="lazy"><figcaption>누적 분류 결과 175건 시각화</figcaption></figure>
-          </div>
-          <ul class="grid-list"><li>약 9,000장의 Roboflow 데이터셋으로 YOLOv8n 학습</li><li>OpenCV 기반 실시간 웹캠 프레임 처리</li><li>탐지 클래스·Bounding Box·신뢰도 표시</li><li>Flask로 AI 모델과 웹 화면 연동</li><li>탐지 결과 CSV 저장 및 누적 분류 결과 시각화</li></ul>
-          <p class="result"><strong>구현 결과</strong> 실시간 탐지·분류, CSV 저장, 누적 시각화 구현 (모니터링 화면 목표 대비 80%) · Jetson Nano 이식은 용량 문제로 다음 과제로 남김</p>
-          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/recycling" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/recycling/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a></div>
-        </article>
-
-        <article class="project">
-          <div class="meta"><span>04</span><span>IoT · 3인 팀 · 팀장</span></div>
-          <h3>IoT 온도 모니터링 시스템</h3>
-          <p class="subtitle">멀티탭 과열을 미리 감지하기 위해 센서 데이터를 수집·저장·시각화하고 경고하는 시스템</p>
-          <div class="tags"><span>ESP32</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span></div>
-          <div class="visual-grid">
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/architecture.png" alt="IoT 시스템 구조도" loading="lazy"><figcaption>시스템 구조도</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/node-red-flow.png" alt="Node-RED 플로우" loading="lazy"><figcaption>Node-RED → InfluxDB 저장 플로우</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/iot/grafana-warning.png" alt="Grafana 경고 온도 그래프" loading="lazy"><figcaption>Grafana 경고 구간 그래프</figcaption></figure>
-          </div>
-          <div class="cols">
-            <div><h4>시스템</h4><ul><li>ESP32 센서로 1~2초 간격 온도 수집</li><li>MQTT 기반 실시간 전송</li><li>임계 온도 도달 시 Buzzer 경고</li><li>Node-RED → InfluxDB → Grafana 파이프라인</li></ul></div>
-            <div><h4>담당 (팀장)</h4><ul><li>프로젝트 일정 계획·진행 관리</li><li>데이터 수집 및 모니터링</li><li>데이터 시각화 및 예측</li><li>Grok API 기반 AI 예측 연동</li></ul></div>
-          </div>
-          <p class="result caution"><strong>개발 범위</strong> 센서·DB·Grafana 경보 기능은 완료했습니다. AI 예측은 Node-RED에서 데이터가 <code>[object]</code> 형식으로 넘어가는 문제로 미완성입니다.</p>
-          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/iot" target="_blank" rel="noreferrer">프로젝트 문서 →</a><a class="link" href="docs/iot/slides.pdf" target="_blank" rel="noreferrer">발표자료 PDF →</a></div>
-        </article>
-
-        <article class="project">
-          <div class="meta"><span>05</span><span>Robot Automation · 2인 팀</span></div>
-          <h3>OCR 기반 Dobot 로봇 자동화 시스템</h3>
-          <p class="subtitle">문자를 인식해 조건에 따라 로봇 팔 동작을 자동 전환하는 「철거대장」 프로젝트</p>
-          <div class="tags"><span>Dobot Magician Lite</span><span>DobotLab</span><span>OCR</span><span>Block Coding</span></div>
-          <div class="visual-grid">
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/dobot/pass-destroy-setup.jpg" alt="PASS와 Destroy 표식" loading="lazy"><figcaption>PASS / Destroy 표식 인식</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/dobot/destroy-remove.jpg" alt="Destroy 인식 후 블록 제거" loading="lazy"><figcaption>Destroy 인식 → 블록 제거</figcaption></figure>
-            <figure class="visual-card fit"><img class="project-shot" src="assets/projects/dobot/block-code.png" alt="DobotLab 블록코딩" loading="lazy"><figcaption>인식 → 판단 → 행동 블록코딩 루틴</figcaption></figure>
-          </div>
-          <ul class="grid-list"><li>pass / destroy 문자 OCR 인식</li><li>인식 결과에 따른 조건 분기 로직 설계</li><li>Dobot 암 위치 제어 및 블록 제거 동작 구현</li><li>인식 → 판단 → 행동 반복 루틴 통합</li><li>조명·문자 크기에 따른 인식률 문제 테스트 및 조건 조정</li></ul>
-          <p class="result"><strong>구현 결과</strong> 조건 분기·블록 제거 동작 100%, OCR 문자 인식 목표 대비 80%</p>
-          <div class="links"><a class="link" href="https://github.com/JHY0259/portfolio/tree/main/docs/dobot" target="_blank" rel="noreferrer">프로젝트 문서 →</a></div>
-        </article>
-
-        <article class="project">
-          <div class="meta"><span>06</span><span>Web · Mobile · Personal</span></div>
-          <h3>픽셀아트 에디터 — Flutter 앱에서 웹 「Pixel Atelier」로 확장</h3>
-          <p class="subtitle">Flutter로 만든 픽셀아트 앱을 레이어·보호 영역·AI 수정안을 지원하는 웹 에디터로 다시 설계한 개인 프로젝트</p>
-          <div class="tags"><span>JavaScript</span><span>Canvas API</span><span>Pointer Events</span><span>LLM JSON</span><span>Flutter</span><span>Dart</span></div>
-          <div class="visual-grid">
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/editor.png" alt="Pixel Atelier 편집 화면" loading="lazy"><figcaption>편집 화면 · 페이지·레이어·보호 마스크(보라색)</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/ai-preview.png" alt="AI 수정안 미리보기" loading="lazy"><figcaption>AI 수정안 미리보기 · 보호 영역 자동 제외</figcaption></figure>
-            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/welcome.png" alt="Pixel Atelier 시작 화면" loading="lazy"><figcaption>시작 화면 · 새로 만들기 / 불러오기</figcaption></figure>
-          </div>
-          <div class="cols">
-            <div><h4>1차 · Flutter 앱</h4><ul><li>펜·지우개·BFS 채우기(Flood Fill)</li><li>히스토리 스택 실행 취소·다시 실행</li><li>작품 JSON 저장·불러오기, PNG 내보내기</li><li>밑그림 이미지 삽입·투명도 조절</li></ul></div>
-            <div><h4>2차 · Pixel Atelier (웹)</h4><ul><li>원본 배경 + 덧칠 2레이어로 원본 RGB 보존</li><li>여러 페이지(최대 32개)와 페이지별 실행 취소 기록</li><li>보호 마스크: 칠한 도트는 연필·지우개·AI 수정에서 제외</li><li>선택 영역을 JSON으로 LLM에 보내고, 응답을 검증(영역 밖·중복 좌표, 값 범위)해 미리본 뒤 적용</li><li>Bresenham 직선 보간, 좌표별 RGBA·프로젝트 JSON 내보내기</li></ul></div>
-          </div>
-          <p class="result"><strong>구현 결과</strong> 외부 라이브러리 없이 HTML 파일 하나로 동작하며, 아래 링크에서 바로 실행해 볼 수 있습니다.</p>
-          <div class="links"><a class="link" href="https://jhy0259.github.io/pixel-atelier/" target="_blank" rel="noreferrer">▶ 데모 실행 →</a><a class="link" href="https://github.com/JHY0259/pixel-atelier" target="_blank" rel="noreferrer">Pixel Atelier 코드 →</a><a class="link" href="https://github.com/JHY0259/pixel-art-app" target="_blank" rel="noreferrer">Flutter 앱 코드 →</a></div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <div><p class="eyebrow">CONTACT</p><h2>더 자세한 코드는<br>GitHub에서 확인할 수 있습니다.</h2></div>
-      <a class="btn primary" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub 바로가기</a>
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio">
+      <div class="section-head center">
+        <p class="section-eyebrow">PORTFOLIO</p>
+        <h2 class="section-title">프로젝트</h2>
+        <p class="section-sub">카드를 누르면 화면, 담당 역할, 결과와 자료 링크를 볼 수 있습니다.</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="프로젝트 분류">
+        <button class="filter active" type="button" role="tab" aria-selected="true" data-filter="all">전체</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-filter="web">웹</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-filter="ai">AI</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-filter="iot">IoT·로봇</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-filter="mobile">모바일</button>
+        <button class="filter" type="button" role="tab" aria-selected="false" data-filter="award">수상</button>
+      </div>
+      <div class="cards" id="cards"></div>
+      <noscript><p class="section-sub">프로젝트 목록을 보려면 JavaScript를 켜 주세요. 문서는 <a href="https://github.com/JHY0259/portfolio/tree/main/docs">GitHub</a>에서도 볼 수 있습니다.</p></noscript>
+    </section>
+
+    <!-- FEATURED -->
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="featured-inner">
+        <div class="featured-copy">
+          <p class="section-eyebrow light">FEATURED · LIVE DEMO</p>
+          <h2 id="featured-title">Pixel Atelier</h2>
+          <p>Flutter로 만든 픽셀아트 앱을 레이어·여러 페이지·보호 마스크·AI 수정안 미리보기를 지원하는 웹 에디터로 다시 설계했습니다. 설치 없이 브라우저에서 바로 실행해 볼 수 있습니다.</p>
+          <div class="hero-actions">
+            <a class="pill-btn light lg" href="https://jhy0259.github.io/pixel-atelier/" target="_blank" rel="noreferrer">▶ 데모 실행</a>
+            <button class="pill-btn glass lg" type="button" data-open="pixel">자세히 보기</button>
+          </div>
+        </div>
+        <div class="devices" aria-hidden="true">
+          <div class="browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span>jhy0259.github.io/pixel-atelier</span></div>
+            <img src="assets/projects/pixel-atelier/editor.png" alt="" loading="lazy">
+          </div>
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <img src="assets/projects/pixel-atelier/phone.png" alt="" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head center">
+        <p class="section-eyebrow">SKILLS</p>
+        <h2 class="section-title">프로젝트에서 사용한 기술</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card"><h3><i class="dot c-web"></i>Languages</h3><div class="chips"><span>Python</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>C/C++</span></div></article>
+        <article class="skill-card"><h3><i class="dot c-mobile"></i>Web · App</h3><div class="chips"><span>React</span><span>Spring Boot</span><span>Flask</span><span>Streamlit</span><span>Flutter</span><span>Canvas API</span></div></article>
+        <article class="skill-card"><h3><i class="dot c-ai"></i>AI · Vision</h3><div class="chips"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span><span>Ollama</span><span>MCP</span><span>OCR</span></div></article>
+        <article class="skill-card"><h3><i class="dot c-iot"></i>IoT · Data · Tools</h3><div class="chips"><span>ESP32</span><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>Git · GitHub</span></div></article>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="section" id="timeline">
+      <div class="section-head center">
+        <p class="section-eyebrow">TIMELINE</p>
+        <h2 class="section-title">걸어온 길</h2>
+      </div>
+      <ol class="timeline">
+        <li><time>2021.03</time><div><h3>창신대학교 컴퓨터공학 입학</h3></div></li>
+        <li><time>2025.06</time><div><h3>Flutter 픽셀아트 앱</h3><p>개인 프로젝트 · 그리기·채우기·실행 취소·저장</p></div></li>
+        <li><time>2025.06</time><div><h3>IoT 온도 모니터링 시스템 <em>팀장</em></h3><p>ESP32 · MQTT · Node-RED · InfluxDB · Grafana</p></div></li>
+        <li><time>2025.12</time><div><h3>YOLOv8 재활용 폐기물 분류 시스템</h3><p>약 9,000장 학습 · Flask 실시간 탐지</p></div></li>
+        <li><time>2026.06</time><div><h3>OCR 기반 Dobot 로봇 자동화</h3><p>인식 → 판단 → 행동 자동화 루틴</p></div></li>
+        <li class="hl"><time>2026.10</time><div><h3>제4회 경남 AI·SW 경진대회 입선</h3><p>경남 이주자 맞춤형 생활권 탐색 AI · 테스트 539건 통과</p></div></li>
+        <li><time>2026.10</time><div><h3>Pixel Atelier 웹 에디터</h3><p>Flutter 앱을 웹으로 확장 · 라이브 데모 공개</p></div></li>
+        <li><time>2027.02</time><div><h3>졸업 예정</h3></div></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact">
+      <div class="hero-bg soft" aria-hidden="true"><span class="blob b1"></span><span class="blob b3"></span><span class="blob b4"></span></div>
+      <div class="contact-inner">
+        <p class="section-eyebrow">CONTACT</p>
+        <h2>더 자세한 코드는<br>GitHub에서 확인할 수 있습니다.</h2>
+        <div class="hero-actions center">
+          <a class="pill-btn dark lg" href="https://github.com/JHY0259" target="_blank" rel="noreferrer">GitHub 바로가기 ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="lightbox-close" type="button" aria-label="이미지 닫기">×</button>
-    <img id="lightbox-img" alt="">
-    <p id="lightbox-caption"></p>
-  </div>
-
-  <footer>
-    <p>© <span id="year"></span> Jihyun Yoon.</p>
+  <footer class="footer">
+    <p>© <span id="year"></span> Jihyun Yoon</p>
     <p>실제 프로젝트 문서와 구현 기록을 기준으로 작성했습니다.</p>
   </footer>
+
+  <!-- PROJECT DETAIL -->
+  <dialog class="modal" id="modal" aria-labelledby="m-title">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" aria-label="닫기" data-close>×</button>
+      <div class="modal-media">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i><span id="m-url">project</span></div>
+          <a id="m-main-link" href="#" target="_blank" rel="noreferrer" title="원본 이미지 열기"><img id="m-main" alt=""></a>
+        </div>
+        <p class="modal-caption" id="m-caption"></p>
+        <div class="thumbs" id="m-thumbs"></div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta" id="m-meta"></div>
+        <h2 id="m-title"></h2>
+        <p class="modal-sub" id="m-sub"></p>
+        <div class="chips" id="m-tags"></div>
+        <div id="m-sections"></div>
+        <p class="result" id="m-result"></p>
+        <div class="modal-links" id="m-links"></div>
+      </div>
+    </div>
+  </dialog>
+
   <script src="script.js"></script>
 </body>
 </html>
