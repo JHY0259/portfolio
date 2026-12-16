@@ -51,9 +51,9 @@
     <section id="skills" class="section">
       <div class="heading"><p class="eyebrow">SKILLS</p><h2>프로젝트에서 사용한 기술</h2></div>
       <div class="cards two">
-        <article class="card"><h3>Languages</h3><div class="tags"><span>Python</span><span>Java</span><span>TypeScript</span><span>Dart</span><span>C/C++</span></div></article>
-        <article class="card"><h3>Web / App</h3><div class="tags"><span>React</span><span>Spring Boot</span><span>Flask</span><span>FastAPI</span><span>Flutter</span></div></article>
-        <article class="card"><h3>AI / Vision</h3><div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span><span>OCR</span></div></article>
+        <article class="card"><h3>Languages</h3><div class="tags"><span>Python</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>Dart</span><span>C/C++</span></div></article>
+        <article class="card"><h3>Web / App</h3><div class="tags"><span>React</span><span>Spring Boot</span><span>Flask</span><span>FastAPI</span><span>Streamlit</span><span>Flutter</span></div></article>
+        <article class="card"><h3>AI / Vision</h3><div class="tags"><span>YOLOv8</span><span>OpenCV</span><span>Roboflow</span><span>OCR</span><span>Ollama</span><span>MCP</span></div></article>
         <article class="card"><h3>IoT / Data / Tools</h3><div class="tags"><span>MQTT</span><span>Node-RED</span><span>InfluxDB</span><span>Grafana</span><span>Git</span><span>GitHub</span></div></article>
       </div>
       <p class="note">※ 프로젝트 전체 기술과 개인 담당 기술은 프로젝트 설명에서 구분했습니다.</p>
@@ -146,13 +146,21 @@
         </article>
 
         <article class="project">
-          <div class="meta"><span>06</span><span>Mobile · Personal</span></div>
-          <h3>Flutter 픽셀아트 앱</h3>
-          <p class="subtitle">모바일·웹에서 픽셀 그림을 그리고 저장·불러오기·이미지 출력을 할 수 있는 개인 프로젝트</p>
-          <div class="tags"><span>Flutter</span><span>Dart</span><span>CustomPainter</span><span>SharedPreferences</span><span>image_picker</span></div>
-          <ul class="grid-list"><li>펜·지우개·BFS 기반 채우기(Flood Fill) 도구</li><li>히스토리 스택 기반 실행 취소·다시 실행 (Ctrl+Z / Ctrl+Y)</li><li>작품 JSON 직렬화 저장·불러오기·삭제 (모바일 파일 / 웹 SharedPreferences)</li><li>밑그림 이미지 삽입, 캔버스 비율 맞춤 자르기, 투명도 조절</li><li>RepaintBoundary로 격자 없이 PNG 내보내기, 확대·축소</li></ul>
-          <p class="result neutral"><strong>구현 범위</strong> 위 기능은 백업해 둔 소스 코드(lib/) 기준으로 정리했습니다.</p>
-          <div class="links"><a class="link" href="https://github.com/JHY0259/pixel-art-app" target="_blank" rel="noreferrer">소스 코드 보기 →</a></div>
+          <div class="meta"><span>06</span><span>Web · Mobile · Personal</span></div>
+          <h3>픽셀아트 에디터 — Flutter 앱에서 웹 「Pixel Atelier」로 확장</h3>
+          <p class="subtitle">Flutter로 만든 픽셀아트 앱을 레이어·보호 영역·AI 수정안을 지원하는 웹 에디터로 다시 설계한 개인 프로젝트</p>
+          <div class="tags"><span>JavaScript</span><span>Canvas API</span><span>Pointer Events</span><span>LLM JSON</span><span>Flutter</span><span>Dart</span></div>
+          <div class="visual-grid">
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/editor.png" alt="Pixel Atelier 편집 화면" loading="lazy"><figcaption>편집 화면 · 페이지·레이어·보호 마스크(보라색)</figcaption></figure>
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/ai-preview.png" alt="AI 수정안 미리보기" loading="lazy"><figcaption>AI 수정안 미리보기 · 보호 영역 자동 제외</figcaption></figure>
+            <figure class="visual-card"><img class="project-shot" src="assets/projects/pixel-atelier/welcome.png" alt="Pixel Atelier 시작 화면" loading="lazy"><figcaption>시작 화면 · 새로 만들기 / 불러오기</figcaption></figure>
+          </div>
+          <div class="cols">
+            <div><h4>1차 · Flutter 앱</h4><ul><li>펜·지우개·BFS 채우기(Flood Fill)</li><li>히스토리 스택 실행 취소·다시 실행</li><li>작품 JSON 저장·불러오기, PNG 내보내기</li><li>밑그림 이미지 삽입·투명도 조절</li></ul></div>
+            <div><h4>2차 · Pixel Atelier (웹)</h4><ul><li>원본 배경 + 덧칠 2레이어로 원본 RGB 보존</li><li>여러 페이지(최대 32개)와 페이지별 실행 취소 기록</li><li>보호 마스크: 칠한 도트는 연필·지우개·AI 수정에서 제외</li><li>선택 영역을 JSON으로 LLM에 보내고, 응답을 검증(영역 밖·중복 좌표, 값 범위)해 미리본 뒤 적용</li><li>Bresenham 직선 보간, 좌표별 RGBA·프로젝트 JSON 내보내기</li></ul></div>
+          </div>
+          <p class="result"><strong>구현 결과</strong> 외부 라이브러리 없이 HTML 파일 하나로 동작하며, 아래 링크에서 바로 실행해 볼 수 있습니다.</p>
+          <div class="links"><a class="link" href="https://jhy0259.github.io/pixel-atelier/" target="_blank" rel="noreferrer">▶ 데모 실행 →</a><a class="link" href="https://github.com/JHY0259/pixel-atelier" target="_blank" rel="noreferrer">Pixel Atelier 코드 →</a><a class="link" href="https://github.com/JHY0259/pixel-art-app" target="_blank" rel="noreferrer">Flutter 앱 코드 →</a></div>
         </article>
       </div>
     </section>
