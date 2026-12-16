@@ -3,7 +3,7 @@
 지현윤의 개발 프로젝트 포트폴리오 웹사이트입니다.
 
 ## Projects
-1. FoodGuard — 외식업 식자재·발주 및 수요예측 통합 관리 시스템
+1. FoodGuard — AI 식자재 수요 예측·발주·폐기 관리 플랫폼, 2026 캡스톤디자인 ([문서](docs/foodguard/) · [서비스](https://foodguard.duckdns.org))
 2. 경남 이주자 맞춤형 생활권 탐색 AI — 제4회 경남 AI·SW 경진대회 대학부 입선 ([문서](docs/gyeongnam-ai/))
 3. YOLOv8 기반 실시간 재활용 폐기물 분류 시스템 ([문서](docs/recycling/))
 4. IoT 온도 모니터링 시스템 ([문서](docs/iot/))
