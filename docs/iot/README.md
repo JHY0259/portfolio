@@ -20,12 +20,12 @@
 
 ![시스템 구조도](../../assets/projects/iot/architecture.png)
 
-Kepler ESP32 + Real Cube(센서) → MQTT 브로커 → Node-RED → InfluxDB 저장 → Grafana 대시보드 → (Grok API 예측)
+Kepler ESP32 + Real Cube(BME280 온도 센서) → MQTT 브로커 → Node-RED → InfluxDB 저장 → Grafana 대시보드 → (Grok API 예측)
 
 ## 4. 개발 내용
 
 ### 센서 측정과 경보
-- Real Cube로 1~2초 간격으로 온도를 수집했습니다.
+- Real Cube의 BME280 센서로 1~2초 간격으로 온도를 수집했습니다.
 - 측정값이 임계 온도(80℃, 시연 그래프에서는 20℃)를 넘으면 부저가 울립니다.
 - 경보 후 30℃ 이하로 떨어지면 부저가 멈춥니다.
 
@@ -43,7 +43,7 @@ Kepler ESP32 + Real Cube(센서) → MQTT 브로커 → Node-RED → InfluxDB �
 | ![온도 그래프](../../assets/projects/iot/grafana-temperature.png) | ![경고 그래프](../../assets/projects/iot/grafana-warning.png) |
 
 ### AI 활용
-- AI의 도움으로 부저 제어 코드(ESP32 `ledc` PWM)를 고쳤습니다.
+- 팀에서 Grok의 도움을 받아 부저 제어 코드(ESP32 `ledc` PWM)를 수정했습니다.
 - 실시간 온도 값을 Grok에 보내 "1시간 뒤 온도는?" 같은 예측 텍스트를 요청하는 흐름을 설계했습니다.
 
 ## 5. 담당 역할 (본인)
